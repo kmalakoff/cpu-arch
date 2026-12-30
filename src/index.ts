@@ -1,5 +1,5 @@
 import { stringStartsWith } from './compat.ts';
-import execSync from './lib/execSync.ts';
+import execSync from './lib/exec-sync.ts';
 
 const isWindows = process.platform === 'win32' || /^(msys|cygwin)$/.test(process.env.OSTYPE || '');
 
